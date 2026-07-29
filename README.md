@@ -29,6 +29,3 @@ The goal is to highlight how different regions experienced the pandemic, based o
 
 ## 📂 Data Source
 - [COVID-19 Dataset from Kaggle](https://www.kaggle.com/datasets/imdevskp/corona-virus-report)  
-
----
-   cd covid19-analysis
